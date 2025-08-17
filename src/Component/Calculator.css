@@ -1,0 +1,131 @@
+body{
+  background: linear-gradient(90deg, #00ffcc, #ff0077, #ffcc00);
+
+}
+/* Calculator.css */
+.calculator {
+  width: 350px;
+  margin: 60px auto;
+  padding: 20px;
+  border-radius: 20px;
+  background: #1e1e2e;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+/* Calculator Container */
+.calculator {
+  width: 350px;
+  padding: 25px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #1e1e2f, #252542, #101018); /* Stylish dark gradient */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+  text-align: center;
+  transition: 0.3s ease-in-out;
+}
+
+/* Hover effect (optional) */
+.calculator:hover {
+  transform: scale(1.02);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.8);
+}
+
+/* Calculator Title (H1) */
+.calculator h1 {
+  font-size: 42px; /* Bigger title */
+  font-weight: 900;
+  margin-bottom: 25px;
+  text-align: center;
+  letter-spacing: 3px;
+
+  /* Gradient Text */
+  background: linear-gradient(90deg, #00ffcc, #ff0077, #ffcc00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  /* Glow Effect */
+  text-shadow: 0 0 10px rgba(0, 255, 204, 0.7),
+               0 0 20px rgba(255, 0, 119, 0.6),
+               0 0 30px rgba(255, 204, 0, 0.5);
+}
+
+
+
+.display {
+  width: 100%;
+  height: 70px;
+  background: #11111a;
+  color: #00ffcc;
+  font-size: 32px;
+  text-align: right;
+  border-radius: 12px;
+  padding: 15px;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+  box-shadow: inset 0 0 10px rgba(0, 255, 204, 0.2);
+  overflow-x: auto;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+}
+
+button {
+  flex: 1;
+  height: 60px;
+  font-size: 20px;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  background: #2a2a3d;
+  color: #f8f8f8;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+button:hover {
+  background: #3a3a4f;
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.95);
+  background: #00ffcc;
+  color: #111;
+}
+
+/* Special Buttons */
+button:nth-child(4) { /* operators */
+  background: #ff7b54;
+}
+
+button:nth-child(4):hover {
+  background: #ff9671;
+}
+
+.row:last-child button {
+  background: #444459;
+}
+
+.row:last-child button:hover {
+  background: #55556a;
+}
+
+/* Equal button */
+button:contains("="),
+button:last-child {
+  background: #00bfa6;
+  color: #fff;
+}
+
+button:contains("="):hover {
+  background: #00e6c3;
+}
